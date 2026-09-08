@@ -53,3 +53,23 @@ dkms.conf
 
 # debug information files
 *.dwo
+# Zephyr workspace (fetched by west)
+/zephyr/
+/modules/
+/tools/
+/bootloader/
+/.west/
+
+# Build folders (separate for each board)
+/build_STM32F411
+/build_STM32F469
+/build_STM32F072
+/build/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+.idea/
